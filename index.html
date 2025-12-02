@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speedy Calc</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <p type="number" class="inp-num" style="background-color: white;"></p>
+    <div class="calculator">
+        <button onclick="clk('%')">%</button>
+        <button onclick="clk('/')">/</button>
+        <button onclick="calculate('C')">C</button>
+        <button onclick="calculate('clear')">Clear</button>
+        <button onclick="clk(7)">7</button>
+        <button onclick="clk(8)">8</button>
+        <button onclick="clk(9)">9</button>
+        <button onclick="clk('*')">*</button>
+        <button onclick="clk(4)">4</button>
+        <button onclick="clk(5)">5</button>
+        <button onclick="clk(6)">6</button>
+        <button onclick="clk('-')">-</button>
+        <button onclick="clk(1)">1</button>
+        <button onclick="clk(2)">2</button>
+        <button onclick="clk(3)">3</button>
+        <button onclick="clk('+')">+</button>
+        <button onclick="clk('+|-')">+|-</button>
+        <button onclick="clk(0)">0</button>
+        <button onclick="clk('.')">.</button>
+        <button onclick="calculate('enter')">Enter</button>
+    </div>
+    <br>
+    <p class="numb" style="background-color: aliceblue;"></p>
+    <p class="output"></p>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
